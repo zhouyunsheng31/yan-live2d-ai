@@ -1,0 +1,27 @@
+{
+ "Type": "Live2D Expression",
+ "FadeInTime": 0.17,
+ "FadeOutTime": 0.24,
+ "Parameters": [
+  {
+   "Id": "ParamEyeLOpen",
+   "Value": 0.81,
+   "Blend": "Overwrite"
+  },
+  {
+   "Id": "ParamEyeROpen",
+   "Value": 0.84,
+   "Blend": "Overwrite"
+  },
+  {
+   "Id": "ParamIrisSize",
+   "Value": 0.156,
+   "Blend": "Overwrite"
+  },
+  {
+   "Id": "ParamMouthForm",
+   "Value": 0.226,
+   "Blend": "Overwrite"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+  "yan-pajama": {
+    "entry": "LM_Avatar_b4e177c1.model3.json",
+    "folder": "LM_Avatar_b4e177c1",
+    "modelDir": "/models/yan-pajama",
+    "zipUrl": "/downloads/yan-pajama.zip",
+    "zipBytes": 2364889,
+    "stats": {
+      "parameters": 30,
+      "motions": [
+        "Idle",
+        "Breeze",
+        "Nod",
+        "Turn",
+        "Wink",
+        "Speak"
+      ],
+      "expressions": [
+        "Smile",
+        "Blush",
+        "Curious",
+        "Focus",
+        "Surprise",
+        "Winking",
+        "Smirk",
+        "Pout"
+      ],
+      "meshes": 12,
+      "modelVersion": "1.2.1"
+    },
+    "source": "pipeline"
+  },
+  "nova": {
+    "entry": "LM_Nova_02fa9d07.model3.json",
+    "folder": "LM_Nova_02fa9d07",
+    "modelDir": "/models/nova",
+    "zipUrl": "/downloads/nova.zip",
+    "zipBytes": 1958904,
+    "stats": {
+      "parameters": 30,
+      "motions": [
+        "Idle",
+        "Breeze",
+        "Nod",
+        "Turn",
+        "Wink",
+        "Speak"
+      ],
+      "expressions": [
+        "Smile",
+        "Blush",
+        "Curious",
+        "Focus",
+        "Surprise",
+        "Winking",
+        "Smirk",
+        "Pout"
+      ],
+      "meshes": 12,
+      "modelVersion": "1.2.1"
+    },
+    "source": "pipeline"
+  },
+  "yan-school": {
+    "entry": "LM_Avatar_cd24fdf0.model3.json",
+    "folder": "LM_Avatar_cd24fdf0",
+    "modelDir": "/models/yan-school",
+    "zipUrl": "/downloads/yan-school.zip",
+    "zipBytes": 2306261,
+    "stats": {
+      "parameters": 30,
+      "motions": [
+        "Idle",
+        "Breeze",
+        "Nod",
+        "Turn",
+        "Wink",
+        "Speak"
+      ],
+      "expressions": [
+        "Smile",
+        "Blush",
+        "Curious",
+        "Focus",
+        "Surprise",
+        "Winking",
+        "Smirk",
+        "Pout"
+      ],
+      "meshes": 12,
+      "modelVersion": "1.2.1"
+    },
+    "source": "pipeline"
+  },
+  "yan-maid": {
+    "entry": "LM_Avatar_4406f197.model3.json",
+    "folder": "LM_Avatar_4406f197",
+    "modelDir": "/models/yan-maid",
+    "zipUrl": "/downloads/yan-maid.zip",
+    "zipBytes": 2362144,
+    "stats": {
+      "parameters": 30,
+      "motions": [
+        "Idle",
+        "Breeze",
+        "Nod",
+        "Turn",
+        "Wink",
+        "Speak"
+      ],
+      "expressions": [
+        "Smile",
+        "Blush",
+        "Curious",
+        "Focus",
+        "Surprise",
+        "Winking",
+        "Smirk",
+        "Pout"
+      ],
+      "meshes": 12,
+      "modelVersion": "1.2.1"
+    },
+    "source": "pipeline"
+  },
+  "yan": {
+    "entry": "LM_Yan_76cf74f8.model3.json",
+    "folder": "LM_Yan_76cf74f8",
+    "modelDir": "/models/yan",
+    "zipUrl": "/downloads/yan.zip",
+    "zipBytes": 2323829,
+    "stats": {
+      "parameters": 30,
+      "motions": [
+        "Idle",
+        "Breeze",
+        "Nod",
+        "Turn",
+        "Wink",
+        "Speak"
+      ],
+      "expressions": [
+        "Smile",
+        "Blush",
+        "Curious",
+        "Focus",
+        "Surprise",
+        "Winking",
+        "Smirk",
+        "Pout"
+      ],
+      "meshes": 12,
+      "modelVersion": "1.2.1"
+    },
+    "source": "c12"
+  }
+}

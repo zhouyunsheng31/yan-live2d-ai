@@ -1,0 +1,95 @@
+{
+ "Version": 3,
+ "FileReferences": {
+  "Moc": "LM_Avatar_b4e177c1.moc3",
+  "Textures": [
+   "LM_Avatar_b4e177c1.2048/texture_00.png"
+  ],
+  "Physics": "LM_Avatar_b4e177c1.physics3.json",
+  "DisplayInfo": "LM_Avatar_b4e177c1.cdi3.json",
+  "Expressions": [
+   {
+    "Name": "Smile",
+    "File": "LM_Avatar_b4e177c1_Smile.exp3.json"
+   },
+   {
+    "Name": "Blush",
+    "File": "LM_Avatar_b4e177c1_Blush.exp3.json"
+   },
+   {
+    "Name": "Curious",
+    "File": "LM_Avatar_b4e177c1_Curious.exp3.json"
+   },
+   {
+    "Name": "Focus",
+    "File": "LM_Avatar_b4e177c1_Focus.exp3.json"
+   },
+   {
+    "Name": "Surprise",
+    "File": "LM_Avatar_b4e177c1_Surprise.exp3.json"
+   },
+   {
+    "Name": "Winking",
+    "File": "LM_Avatar_b4e177c1_Winking.exp3.json"
+   },
+   {
+    "Name": "Smirk",
+    "File": "LM_Avatar_b4e177c1_Smirk.exp3.json"
+   },
+   {
+    "Name": "Pout",
+    "File": "LM_Avatar_b4e177c1_Pout.exp3.json"
+   }
+  ],
+  "Motions": {
+   "Idle": [
+    {
+     "File": "LM_Avatar_b4e177c1_Idle.motion3.json"
+    }
+   ],
+   "Breeze": [
+    {
+     "File": "LM_Avatar_b4e177c1_Breeze.motion3.json"
+    }
+   ],
+   "Nod": [
+    {
+     "File": "LM_Avatar_b4e177c1_Nod.motion3.json"
+    }
+   ],
+   "Turn": [
+    {
+     "File": "LM_Avatar_b4e177c1_Turn.motion3.json"
+    }
+   ],
+   "Wink": [
+    {
+     "File": "LM_Avatar_b4e177c1_Wink.motion3.json"
+    }
+   ],
+   "Speak": [
+    {
+     "File": "LM_Avatar_b4e177c1_Speak.motion3.json"
+    }
+   ]
+  }
+ },
+ "Groups": [
+  {
+   "Target": "Parameter",
+   "Name": "EyeBlink",
+   "Ids": [
+    "ParamEyeLOpen",
+    "ParamEyeROpen"
+   ]
+  },
+  {
+   "Target": "Parameter",
+   "Name": "LipSync",
+   "Ids": [
+    "ParamMouthOpenY"
+   ]
+  }
+ ],
+ "HitAreas": []
+}

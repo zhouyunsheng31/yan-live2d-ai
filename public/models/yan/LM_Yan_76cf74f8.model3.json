@@ -1,0 +1,95 @@
+{
+ "Version": 3,
+ "FileReferences": {
+  "Moc": "LM_Yan_76cf74f8.moc3",
+  "Textures": [
+   "LM_Yan_76cf74f8.2048/texture_00.png"
+  ],
+  "Physics": "LM_Yan_76cf74f8.physics3.json",
+  "DisplayInfo": "LM_Yan_76cf74f8.cdi3.json",
+  "Expressions": [
+   {
+    "Name": "Smile",
+    "File": "LM_Yan_76cf74f8_Smile.exp3.json"
+   },
+   {
+    "Name": "Blush",
+    "File": "LM_Yan_76cf74f8_Blush.exp3.json"
+   },
+   {
+    "Name": "Curious",
+    "File": "LM_Yan_76cf74f8_Curious.exp3.json"
+   },
+   {
+    "Name": "Focus",
+    "File": "LM_Yan_76cf74f8_Focus.exp3.json"
+   },
+   {
+    "Name": "Surprise",
+    "File": "LM_Yan_76cf74f8_Surprise.exp3.json"
+   },
+   {
+    "Name": "Winking",
+    "File": "LM_Yan_76cf74f8_Winking.exp3.json"
+   },
+   {
+    "Name": "Smirk",
+    "File": "LM_Yan_76cf74f8_Smirk.exp3.json"
+   },
+   {
+    "Name": "Pout",
+    "File": "LM_Yan_76cf74f8_Pout.exp3.json"
+   }
+  ],
+  "Motions": {
+   "Idle": [
+    {
+     "File": "LM_Yan_76cf74f8_Idle.motion3.json"
+    }
+   ],
+   "Breeze": [
+    {
+     "File": "LM_Yan_76cf74f8_Breeze.motion3.json"
+    }
+   ],
+   "Nod": [
+    {
+     "File": "LM_Yan_76cf74f8_Nod.motion3.json"
+    }
+   ],
+   "Turn": [
+    {
+     "File": "LM_Yan_76cf74f8_Turn.motion3.json"
+    }
+   ],
+   "Wink": [
+    {
+     "File": "LM_Yan_76cf74f8_Wink.motion3.json"
+    }
+   ],
+   "Speak": [
+    {
+     "File": "LM_Yan_76cf74f8_Speak.motion3.json"
+    }
+   ]
+  }
+ },
+ "Groups": [
+  {
+   "Target": "Parameter",
+   "Name": "EyeBlink",
+   "Ids": [
+    "ParamEyeLOpen",
+    "ParamEyeROpen"
+   ]
+  },
+  {
+   "Target": "Parameter",
+   "Name": "LipSync",
+   "Ids": [
+    "ParamMouthOpenY"
+   ]
+  }
+ ],
+ "HitAreas": []
+}

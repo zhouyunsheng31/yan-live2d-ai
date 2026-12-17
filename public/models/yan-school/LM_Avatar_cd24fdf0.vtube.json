@@ -1,0 +1,303 @@
+{
+ "Version": 1,
+ "Name": "妍 · 学院装",
+ "ModelID": "0c2e892d9c1a55c1905025def015be1e",
+ "FileReferences": {
+  "Icon": "LM_Avatar_cd24fdf0_icon.png",
+  "Model": "LM_Avatar_cd24fdf0.model3.json",
+  "IdleAnimation": "LM_Avatar_cd24fdf0_Idle.motion3.json",
+  "IdleAnimationWhenTrackingLost": "LM_Avatar_cd24fdf0_Idle.motion3.json"
+ },
+ "PhysicsSettings": {
+  "Use": true,
+  "UseLegacyPhysics": false,
+  "Live2DPhysicsFPS": 3,
+  "PhysicsStrength": 68,
+  "WindStrength": 0,
+  "DraggingPhysicsStrength": 33
+ },
+ "HotkeySettings": {
+  "UseOnScreenHotkeys": false,
+  "UseKeyboardHotkeys": true,
+  "SendOnScreenHotkeysToPC": true,
+  "OnScreenHotkeyAlpha": 88
+ },
+ "ParameterSettings": [
+  {
+   "Folder": "",
+   "Name": "元音展唇",
+   "Input": "VoiceE",
+   "InputRangeLower": 0.05,
+   "InputRangeUpper": 0.95,
+   "OutputRangeLower": 0,
+   "OutputRangeUpper": 0.298,
+   "ClampInput": true,
+   "ClampOutput": true,
+   "UseBlinking": false,
+   "UseBreathing": false,
+   "OutputLive2D": "ParamMouthWidth",
+   "Smoothing": 8,
+   "Minimized": false
+  },
+  {
+   "Folder": "",
+   "Name": "口播开合",
+   "Input": "VoiceVolume",
+   "InputRangeLower": 0.019,
+   "InputRangeUpper": 0.79,
+   "OutputRangeLower": 0,
+   "OutputRangeUpper": 0.935,
+   "ClampInput": true,
+   "ClampOutput": true,
+   "UseBlinking": false,
+   "UseBreathing": false,
+   "OutputLive2D": "ParamMouthOpenY",
+   "Smoothing": 5,
+   "Minimized": false
+  },
+  {
+   "Folder": "",
+   "Name": "元音 A",
+   "Input": "VoiceA",
+   "InputRangeLower": 0.02,
+   "InputRangeUpper": 0.91,
+   "OutputRangeLower": 0,
+   "OutputRangeUpper": 1,
+   "ClampInput": true,
+   "ClampOutput": true,
+   "UseBlinking": false,
+   "UseBreathing": false,
+   "OutputLive2D": "ParamVoiceA",
+   "Smoothing": 5,
+   "Minimized": false
+  },
+  {
+   "Folder": "",
+   "Name": "元音 I",
+   "Input": "VoiceI",
+   "InputRangeLower": 0.02,
+   "InputRangeUpper": 0.91,
+   "OutputRangeLower": 0,
+   "OutputRangeUpper": 1,
+   "ClampInput": true,
+   "ClampOutput": true,
+   "UseBlinking": false,
+   "UseBreathing": false,
+   "OutputLive2D": "ParamVoiceI",
+   "Smoothing": 5,
+   "Minimized": false
+  },
+  {
+   "Folder": "",
+   "Name": "元音 U",
+   "Input": "VoiceU",
+   "InputRangeLower": 0.02,
+   "InputRangeUpper": 0.91,
+   "OutputRangeLower": 0,
+   "OutputRangeUpper": 1,
+   "ClampInput": true,
+   "ClampOutput": true,
+   "UseBlinking": false,
+   "UseBreathing": false,
+   "OutputLive2D": "ParamVoiceU",
+   "Smoothing": 5,
+   "Minimized": false
+  },
+  {
+   "Folder": "",
+   "Name": "元音 E",
+   "Input": "VoiceE",
+   "InputRangeLower": 0.02,
+   "InputRangeUpper": 0.91,
+   "OutputRangeLower": 0,
+   "OutputRangeUpper": 1,
+   "ClampInput": true,
+   "ClampOutput": true,
+   "UseBlinking": false,
+   "UseBreathing": false,
+   "OutputLive2D": "ParamVoiceE",
+   "Smoothing": 5,
+   "Minimized": false
+  },
+  {
+   "Folder": "",
+   "Name": "元音 O",
+   "Input": "VoiceO",
+   "InputRangeLower": 0.02,
+   "InputRangeUpper": 0.91,
+   "OutputRangeLower": 0,
+   "OutputRangeUpper": 1,
+   "ClampInput": true,
+   "ClampOutput": true,
+   "UseBlinking": false,
+   "UseBreathing": false,
+   "OutputLive2D": "ParamVoiceO",
+   "Smoothing": 5,
+   "Minimized": false
+  }
+ ],
+ "Hotkeys": [
+  {
+   "HotkeyID": "2672f68225fa53ecbc5b248cd7263f73",
+   "Name": "点头",
+   "Action": "TriggerAnimation",
+   "File": "LM_Avatar_cd24fdf0_Nod.motion3.json",
+   "Folder": "",
+   "Triggers": {
+    "Trigger1": "N1",
+    "Trigger2": "",
+    "Trigger3": "",
+    "ScreenButton": 1
+   },
+   "IsGlobal": false,
+   "IsActive": true,
+   "Minimized": false,
+   "StopsOnLastFrame": false,
+   "DeactivateAfterKeyTypedAfterMillis": -1
+  },
+  {
+   "HotkeyID": "eefdc101f8e6524cbf6e3e762c780fbe",
+   "Name": "转头",
+   "Action": "TriggerAnimation",
+   "File": "LM_Avatar_cd24fdf0_Turn.motion3.json",
+   "Folder": "",
+   "Triggers": {
+    "Trigger1": "N2",
+    "Trigger2": "",
+    "Trigger3": "",
+    "ScreenButton": 2
+   },
+   "IsGlobal": false,
+   "IsActive": true,
+   "Minimized": false,
+   "StopsOnLastFrame": false,
+   "DeactivateAfterKeyTypedAfterMillis": -1
+  },
+  {
+   "HotkeyID": "588fed0d56be50319eb5d695fbd96a72",
+   "Name": "单眨",
+   "Action": "TriggerAnimation",
+   "File": "LM_Avatar_cd24fdf0_Wink.motion3.json",
+   "Folder": "",
+   "Triggers": {
+    "Trigger1": "N3",
+    "Trigger2": "",
+    "Trigger3": "",
+    "ScreenButton": 3
+   },
+   "IsGlobal": false,
+   "IsActive": true,
+   "Minimized": false,
+   "StopsOnLastFrame": false,
+   "DeactivateAfterKeyTypedAfterMillis": -1
+  },
+  {
+   "HotkeyID": "c79c280b8d6c5020b4d9afe37510fd28",
+   "Name": "微风",
+   "Action": "TriggerAnimation",
+   "File": "LM_Avatar_cd24fdf0_Breeze.motion3.json",
+   "Folder": "",
+   "Triggers": {
+    "Trigger1": "N4",
+    "Trigger2": "",
+    "Trigger3": "",
+    "ScreenButton": 4
+   },
+   "IsGlobal": false,
+   "IsActive": true,
+   "Minimized": false,
+   "StopsOnLastFrame": false,
+   "DeactivateAfterKeyTypedAfterMillis": -1
+  },
+  {
+   "HotkeyID": "0c38d232f26c5321a1c7e08a6e82bb80",
+   "Name": "笑眼",
+   "Action": "ToggleExpression",
+   "File": "LM_Avatar_cd24fdf0_Smile.exp3.json",
+   "Folder": "",
+   "Triggers": {
+    "Trigger1": "N5",
+    "Trigger2": "",
+    "Trigger3": "",
+    "ScreenButton": 5
+   },
+   "IsGlobal": false,
+   "IsActive": true,
+   "Minimized": false,
+   "StopsOnLastFrame": false,
+   "DeactivateAfterKeyTypedAfterMillis": -1
+  },
+  {
+   "HotkeyID": "b1e28255f5fb589e9cd602368181d5db",
+   "Name": "脸红",
+   "Action": "ToggleExpression",
+   "File": "LM_Avatar_cd24fdf0_Blush.exp3.json",
+   "Folder": "",
+   "Triggers": {
+    "Trigger1": "N6",
+    "Trigger2": "",
+    "Trigger3": "",
+    "ScreenButton": 6
+   },
+   "IsGlobal": false,
+   "IsActive": true,
+   "Minimized": false,
+   "StopsOnLastFrame": false,
+   "DeactivateAfterKeyTypedAfterMillis": -1
+  },
+  {
+   "HotkeyID": "8706b706f9c055b594d7bf229c0bddb6",
+   "Name": "好奇",
+   "Action": "ToggleExpression",
+   "File": "LM_Avatar_cd24fdf0_Curious.exp3.json",
+   "Folder": "",
+   "Triggers": {
+    "Trigger1": "N7",
+    "Trigger2": "",
+    "Trigger3": "",
+    "ScreenButton": 7
+   },
+   "IsGlobal": false,
+   "IsActive": true,
+   "Minimized": false,
+   "StopsOnLastFrame": false,
+   "DeactivateAfterKeyTypedAfterMillis": -1
+  },
+  {
+   "HotkeyID": "4c74d60e897d5e348ab7fd022961a4f6",
+   "Name": "抿嘴",
+   "Action": "ToggleExpression",
+   "File": "LM_Avatar_cd24fdf0_Pout.exp3.json",
+   "Folder": "",
+   "Triggers": {
+    "Trigger1": "N8",
+    "Trigger2": "",
+    "Trigger3": "",
+    "ScreenButton": 8
+   },
+   "IsGlobal": false,
+   "IsActive": true,
+   "Minimized": false,
+   "StopsOnLastFrame": false,
+   "DeactivateAfterKeyTypedAfterMillis": -1
+  },
+  {
+   "HotkeyID": "f3940ff9c74d5ddca08c2ee17b5ff753",
+   "Name": "清空表情",
+   "Action": "RemoveAllExpressions",
+   "File": "",
+   "Folder": "",
+   "Triggers": {
+    "Trigger1": "N0",
+    "Trigger2": "",
+    "Trigger3": "",
+    "ScreenButton": -1
+   },
+   "IsGlobal": false,
+   "IsActive": true,
+   "Minimized": false,
+   "StopsOnLastFrame": false,
+   "DeactivateAfterKeyTypedAfterMillis": -1
+  }
+ ]
+}

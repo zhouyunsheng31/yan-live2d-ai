@@ -1,0 +1,128 @@
+{
+ "Version": 3,
+ "Meta": {
+  "PhysicsSettingCount": 1,
+  "TotalInputCount": 3,
+  "TotalOutputCount": 2,
+  "VertexCount": 3,
+  "Fps": 60,
+  "EffectiveForces": {
+   "Gravity": {
+    "X": 0,
+    "Y": -1
+   },
+   "Wind": {
+    "X": 0,
+    "Y": 0
+   }
+  },
+  "PhysicsDictionary": [
+   {
+    "Id": "PhysicsSetting1",
+    "Name": "Locks"
+   }
+  ]
+ },
+ "PhysicsSettings": [
+  {
+   "Id": "PhysicsSetting1",
+   "Input": [
+    {
+     "Source": {
+      "Target": "Parameter",
+      "Id": "ParamAngleX"
+     },
+     "Weight": 72,
+     "Type": "X",
+     "Reflect": false
+    },
+    {
+     "Source": {
+      "Target": "Parameter",
+      "Id": "ParamBodyAngleX"
+     },
+     "Weight": 28,
+     "Type": "X",
+     "Reflect": false
+    },
+    {
+     "Source": {
+      "Target": "Parameter",
+      "Id": "ParamAngleZ"
+     },
+     "Weight": 100,
+     "Type": "Angle",
+     "Reflect": false
+    }
+   ],
+   "Output": [
+    {
+     "Destination": {
+      "Target": "Parameter",
+      "Id": "ParamHairSide"
+     },
+     "VertexIndex": 1,
+     "Scale": 2.12,
+     "Weight": 100,
+     "Type": "Angle",
+     "Reflect": false
+    },
+    {
+     "Destination": {
+      "Target": "Parameter",
+      "Id": "ParamHairSideTip"
+     },
+     "VertexIndex": 2,
+     "Scale": 2.71,
+     "Weight": 100,
+     "Type": "Angle",
+     "Reflect": false
+    }
+   ],
+   "Vertices": [
+    {
+     "Position": {
+      "X": 0,
+      "Y": 0
+     },
+     "Radius": 0,
+     "Delay": 1,
+     "Acceleration": 1,
+     "Mobility": 1
+    },
+    {
+     "Position": {
+      "X": 0,
+      "Y": 8.3
+     },
+     "Radius": 8.3,
+     "Mobility": 0.774,
+     "Delay": 0.8,
+     "Acceleration": 1.09
+    },
+    {
+     "Position": {
+      "X": 0,
+      "Y": 18.3
+     },
+     "Radius": 10,
+     "Mobility": 0.774,
+     "Delay": 0.72,
+     "Acceleration": 1.09
+    }
+   ],
+   "Normalization": {
+    "Position": {
+     "Minimum": -6,
+     "Default": 0,
+     "Maximum": 6
+    },
+    "Angle": {
+     "Minimum": -10,
+     "Default": 0,
+     "Maximum": 10
+    }
+   }
+  }
+ ]
+}

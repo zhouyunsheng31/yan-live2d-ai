@@ -1,0 +1,39 @@
+{
+  "id": "nova",
+  "name": "星野 Nova",
+  "prompt": "二次元动漫风格角色立绘，正面全身站姿，A-pose 双臂自然微张，一位银白色及腰长直发的少女，海蓝色大眼睛，头侧戴深蓝色蝴蝶结发饰，穿着白色水手领学院风上衣、深蓝色百褶短裙、白色长袜与棕色小皮鞋，自然微笑，双眼睁开，嘴自然闭合，头顶和鞋子完整留在画面内，人物居中，纯透明背景，赛璐璐平涂上色，干净清晰描边，高细节，无文字无水印，无其他人物",
+  "createdAt": "2026-12-17T14:59:57.381Z",
+  "sourceImage": "pipeline/clean/nova.png",
+  "modelFolder": "LM_Nova_02fa9d07",
+  "entry": "LM_Nova_02fa9d07.model3.json",
+  "modelUrl": "/models/nova/LM_Nova_02fa9d07.model3.json",
+  "zipUrl": "/downloads/nova.zip",
+  "zipBytes": 1958904,
+  "zipFiles": 21,
+  "stats": {
+    "parameters": 30,
+    "motions": [
+      "Idle",
+      "Breeze",
+      "Nod",
+      "Turn",
+      "Wink",
+      "Speak"
+    ],
+    "expressions": [
+      "Smile",
+      "Blush",
+      "Curious",
+      "Focus",
+      "Surprise",
+      "Winking",
+      "Smirk",
+      "Pout"
+    ],
+    "meshes": 12,
+    "modelVersion": "1.2.1"
+  },
+  "warnings": [
+    "本地草稿保留连贯底稿，五官分层。独立发束与遮挡补画需要云端精拆。"
+  ]
+}

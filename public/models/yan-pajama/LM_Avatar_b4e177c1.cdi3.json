@@ -1,0 +1,237 @@
+{
+ "Version": 3,
+ "Parameters": [
+  {
+   "Id": "ParamAngleX",
+   "GroupId": "Group1",
+   "Name": "头部 · 左右"
+  },
+  {
+   "Id": "ParamBodyAngleX",
+   "GroupId": "Group2",
+   "Name": "身体 · 左右"
+  },
+  {
+   "Id": "ParamAngleY",
+   "GroupId": "Group1",
+   "Name": "头部 · 抬低"
+  },
+  {
+   "Id": "ParamBodyAngleY",
+   "GroupId": "Group2",
+   "Name": "身体 · 抬低"
+  },
+  {
+   "Id": "ParamAngleZ",
+   "GroupId": "Group1",
+   "Name": "头部 · 倾斜"
+  },
+  {
+   "Id": "ParamBodyAngleZ",
+   "GroupId": "Group2",
+   "Name": "身体 · 倾斜"
+  },
+  {
+   "Id": "ParamBreath",
+   "GroupId": "Group2",
+   "Name": "呼吸"
+  },
+  {
+   "Id": "ParamWeightShift",
+   "GroupId": "Group2",
+   "Name": "重心"
+  },
+  {
+   "Id": "ParamEyeROpen",
+   "GroupId": "Group3",
+   "Name": "画面左 · 睁眼"
+  },
+  {
+   "Id": "ParamEyeRSmile",
+   "GroupId": "Group3",
+   "Name": "画面左 · 笑眼"
+  },
+  {
+   "Id": "ParamEyeLOpen",
+   "GroupId": "Group3",
+   "Name": "画面右 · 睁眼"
+  },
+  {
+   "Id": "ParamEyeLSmile",
+   "GroupId": "Group3",
+   "Name": "画面右 · 笑眼"
+  },
+  {
+   "Id": "ParamEyeBallX",
+   "GroupId": "Group3",
+   "Name": "视线 · 左右"
+  },
+  {
+   "Id": "ParamEyeBallY",
+   "GroupId": "Group3",
+   "Name": "视线 · 上下"
+  },
+  {
+   "Id": "ParamIrisSize",
+   "GroupId": "Group3",
+   "Name": "虹膜大小"
+  },
+  {
+   "Id": "ParamMouthWidth",
+   "GroupId": "Group4",
+   "Name": "口宽"
+  },
+  {
+   "Id": "ParamMouthX",
+   "GroupId": "Group4",
+   "Name": "嘴角偏向"
+  },
+  {
+   "Id": "ParamMouthOpenY",
+   "GroupId": "Group4",
+   "Name": "开口"
+  },
+  {
+   "Id": "ParamMouthForm",
+   "GroupId": "Group4",
+   "Name": "嘴角"
+  },
+  {
+   "Id": "ParamMouthPucker",
+   "GroupId": "Group4",
+   "Name": "收圆"
+  },
+  {
+   "Id": "ParamVoiceA",
+   "GroupId": "Group4",
+   "Name": "元音 A"
+  },
+  {
+   "Id": "ParamVoiceI",
+   "GroupId": "Group4",
+   "Name": "元音 I"
+  },
+  {
+   "Id": "ParamVoiceU",
+   "GroupId": "Group4",
+   "Name": "元音 U"
+  },
+  {
+   "Id": "ParamVoiceE",
+   "GroupId": "Group4",
+   "Name": "元音 E"
+  },
+  {
+   "Id": "ParamVoiceO",
+   "GroupId": "Group4",
+   "Name": "元音 O"
+  },
+  {
+   "Id": "ParamCheek",
+   "GroupId": "Group5",
+   "Name": "脸颊暖色"
+  },
+  {
+   "Id": "ParamHairSide",
+   "GroupId": "Group6",
+   "Name": "侧发"
+  },
+  {
+   "Id": "ParamHairSideTip",
+   "GroupId": "Group6",
+   "Name": "侧发末端"
+  },
+  {
+   "Id": "ParamWind",
+   "GroupId": "Group6",
+   "Name": "微风"
+  },
+  {
+   "Id": "ParamShoulder",
+   "GroupId": "Group2",
+   "Name": "肩线"
+  }
+ ],
+ "ParameterGroups": [
+  {
+   "Id": "Group1",
+   "GroupId": "",
+   "Name": "头部"
+  },
+  {
+   "Id": "Group2",
+   "GroupId": "",
+   "Name": "躯干"
+  },
+  {
+   "Id": "Group3",
+   "GroupId": "",
+   "Name": "眼睛"
+  },
+  {
+   "Id": "Group4",
+   "GroupId": "",
+   "Name": "嘴部"
+  },
+  {
+   "Id": "Group5",
+   "GroupId": "",
+   "Name": "表情"
+  },
+  {
+   "Id": "Group6",
+   "GroupId": "",
+   "Name": "飘动"
+  }
+ ],
+ "Parts": [
+  {
+   "Id": "PartCanvas",
+   "Name": "局部网格 · 联动底稿"
+  },
+  {
+   "Id": "PartFlush",
+   "Name": "双颊 · 暖色"
+  },
+  {
+   "Id": "PartEyeR",
+   "Name": "画面左眼 · 眼白与睫线"
+  },
+  {
+   "Id": "PartIrisR",
+   "Name": "画面左眼 · 眼珠与高光"
+  },
+  {
+   "Id": "PartLashR",
+   "Name": "画面左眼 · 上睫线"
+  },
+  {
+   "Id": "PartLidR",
+   "Name": "左 · 闭眼线"
+  },
+  {
+   "Id": "PartEyeL",
+   "Name": "画面右眼 · 眼白与睫线"
+  },
+  {
+   "Id": "PartIrisL",
+   "Name": "画面右眼 · 眼珠与高光"
+  },
+  {
+   "Id": "PartLashL",
+   "Name": "画面右眼 · 上睫线"
+  },
+  {
+   "Id": "PartLidL",
+   "Name": "右 · 闭眼线"
+  },
+  {
+   "Id": "PartLip",
+   "Name": "原画唇线"
+  },
+  {
+   "Id": "PartMouth",
+   "Name": "开口 · 口腔与舌"
+  }
+ ]
+}

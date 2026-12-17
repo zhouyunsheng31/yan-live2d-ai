@@ -1,0 +1,95 @@
+{
+ "Version": 3,
+ "FileReferences": {
+  "Moc": "LM_Nova_02fa9d07.moc3",
+  "Textures": [
+   "LM_Nova_02fa9d07.2048/texture_00.png"
+  ],
+  "Physics": "LM_Nova_02fa9d07.physics3.json",
+  "DisplayInfo": "LM_Nova_02fa9d07.cdi3.json",
+  "Expressions": [
+   {
+    "Name": "Smile",
+    "File": "LM_Nova_02fa9d07_Smile.exp3.json"
+   },
+   {
+    "Name": "Blush",
+    "File": "LM_Nova_02fa9d07_Blush.exp3.json"
+   },
+   {
+    "Name": "Curious",
+    "File": "LM_Nova_02fa9d07_Curious.exp3.json"
+   },
+   {
+    "Name": "Focus",
+    "File": "LM_Nova_02fa9d07_Focus.exp3.json"
+   },
+   {
+    "Name": "Surprise",
+    "File": "LM_Nova_02fa9d07_Surprise.exp3.json"
+   },
+   {
+    "Name": "Winking",
+    "File": "LM_Nova_02fa9d07_Winking.exp3.json"
+   },
+   {
+    "Name": "Smirk",
+    "File": "LM_Nova_02fa9d07_Smirk.exp3.json"
+   },
+   {
+    "Name": "Pout",
+    "File": "LM_Nova_02fa9d07_Pout.exp3.json"
+   }
+  ],
+  "Motions": {
+   "Idle": [
+    {
+     "File": "LM_Nova_02fa9d07_Idle.motion3.json"
+    }
+   ],
+   "Breeze": [
+    {
+     "File": "LM_Nova_02fa9d07_Breeze.motion3.json"
+    }
+   ],
+   "Nod": [
+    {
+     "File": "LM_Nova_02fa9d07_Nod.motion3.json"
+    }
+   ],
+   "Turn": [
+    {
+     "File": "LM_Nova_02fa9d07_Turn.motion3.json"
+    }
+   ],
+   "Wink": [
+    {
+     "File": "LM_Nova_02fa9d07_Wink.motion3.json"
+    }
+   ],
+   "Speak": [
+    {
+     "File": "LM_Nova_02fa9d07_Speak.motion3.json"
+    }
+   ]
+  }
+ },
+ "Groups": [
+  {
+   "Target": "Parameter",
+   "Name": "EyeBlink",
+   "Ids": [
+    "ParamEyeLOpen",
+    "ParamEyeROpen"
+   ]
+  },
+  {
+   "Target": "Parameter",
+   "Name": "LipSync",
+   "Ids": [
+    "ParamMouthOpenY"
+   ]
+  }
+ ],
+ "HitAreas": []
+}

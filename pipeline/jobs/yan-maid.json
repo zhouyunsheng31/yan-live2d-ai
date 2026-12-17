@@ -1,0 +1,61 @@
+{
+  "id": "yan-maid",
+  "name": "妍 · 女仆装",
+  "prompt": "严格保持参考图中角色的脸型五官、琥珀色大眼、深青蓝色双丸子头、橙色蝴蝶结发饰和橙色小锅发夹完全不变，保持正面全身、双臂微张的 A-pose 站姿、体型比例、自然闭口微笑、双眼睁开、完整头顶与鞋子、居中构图与画面留白完全一致；仅将身上的服装换成：经典黑白女仆装：黑色连衣裙配白色蕾丝围裙、白色荷叶边领口与裙边、黑色蝴蝶结领结、白色过膝袜和黑色玛丽珍鞋。纯透明背景，二次元赛璐璐平涂插画，干净清晰的描边，色彩鲜明，无文字无水印，无其他人物。",
+  "status": "done",
+  "step": "done",
+  "progress": 100,
+  "message": "角色已就绪",
+  "startedAt": "2026-12-17T14:59:39.200Z",
+  "updatedAt": "2026-12-17T15:00:11.339Z",
+  "logs": [
+    "[14:59:39] 使用已有图片 pipeline/raw/yan-maid.png",
+    "[14:59:49] 透明通道处理: {\"src\": \"/root/.pots/bots/xiaoguo/workspace/sumus-live2d-clone/pipeline/raw/yan-maid.png\", \"dst\": \"/root/.pots/bots/xiaoguo/workspace/sumus-live2d-clone/pipeline/clean/yan-maid.png\", \"size\": [1024, 1536], \"cornerAlpha\": [0, 0, 0, 0], \"opaqueCorners\": 0, \"bbox\": [88, 66, 935, 1496], \"opaqueRatio\": 0.3584}",
+    "[14:59:49] 角色包围盒 848x1431 @ (88,66)，占画布 93% 高",
+    "[14:59:58] LumiMotion studio.py build --engine local 开始（本地排队）",
+    "[15:00:11] LumiMotion 完成（22s）",
+    "[15:00:11] 模型导出 LM_Avatar_4406f197: 30 参数 / 6 动作 / 8 表情",
+    "[15:00:11] 完成：/models/yan-maid/LM_Avatar_4406f197.model3.json（ZIP 2.25 MB）"
+  ],
+  "result": {
+    "id": "yan-maid",
+    "name": "妍 · 女仆装",
+    "prompt": "严格保持参考图中角色的脸型五官、琥珀色大眼、深青蓝色双丸子头、橙色蝴蝶结发饰和橙色小锅发夹完全不变，保持正面全身、双臂微张的 A-pose 站姿、体型比例、自然闭口微笑、双眼睁开、完整头顶与鞋子、居中构图与画面留白完全一致；仅将身上的服装换成：经典黑白女仆装：黑色连衣裙配白色蕾丝围裙、白色荷叶边领口与裙边、黑色蝴蝶结领结、白色过膝袜和黑色玛丽珍鞋。纯透明背景，二次元赛璐璐平涂插画，干净清晰的描边，色彩鲜明，无文字无水印，无其他人物。",
+    "createdAt": "2026-12-17T15:00:11.337Z",
+    "sourceImage": "pipeline/clean/yan-maid.png",
+    "modelFolder": "LM_Avatar_4406f197",
+    "entry": "LM_Avatar_4406f197.model3.json",
+    "modelUrl": "/models/yan-maid/LM_Avatar_4406f197.model3.json",
+    "zipUrl": "/downloads/yan-maid.zip",
+    "zipBytes": 2362144,
+    "zipFiles": 21,
+    "stats": {
+      "parameters": 30,
+      "motions": [
+        "Idle",
+        "Breeze",
+        "Nod",
+        "Turn",
+        "Wink",
+        "Speak"
+      ],
+      "expressions": [
+        "Smile",
+        "Blush",
+        "Curious",
+        "Focus",
+        "Surprise",
+        "Winking",
+        "Smirk",
+        "Pout"
+      ],
+      "meshes": 12,
+      "modelVersion": "1.2.1"
+    },
+    "warnings": [
+      "本地草稿保留连贯底稿，五官分层。独立发束与遮挡补画需要云端精拆。"
+    ]
+  },
+  "error": null,
+  "finishedAt": "2026-12-17T15:00:11.338Z"
+}

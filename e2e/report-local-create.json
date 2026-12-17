@@ -1,0 +1,46 @@
+{
+  "baseUrl": "http://127.0.0.1:3180",
+  "checks": {
+    "mode-pill-local": true,
+    "progressSnapshots": [
+      "准备中…",
+      "任务已提交",
+      "清理透明通道、检查构图…",
+      "LumiMotion 本地草稿建模中…"
+    ],
+    "elapsedSec": 28,
+    "local-result-appears": true,
+    "resultText": "本地管线 · 已生成\n本地测试角色\n\n已生成真实模型：30 参数 · 6 动作 · 8 表情 · ZIP 1.9 MB\n\n在工作台打开 →\n下载模型包",
+    "local-result-tag": true,
+    "local-result-stats": true,
+    "logSnippet": [
+      "[16:44:06] LumiMotion studio.py build --engine local 开始（本地排队）",
+      "[16:44:21] LumiMotion 完成（15s）",
+      "[16:44:21] 模型导出 LM_Avatar_9b7751e1: 30 参数 / 6 动作 / 8 表情",
+      "[16:44:22] 完成：/models/oc-mxrsgyd30v/LM_Avatar_9b7751e1.model3.json（ZIP 1.86 MB）"
+    ],
+    "local-logs-lumimotion": true,
+    "studio": {
+      "ready": true,
+      "characterId": "oc-mxrsgyd30v",
+      "modelUrl": "/models/oc-mxrsgyd30v/LM_Avatar_9b7751e1.model3.json",
+      "ratio": 0.1628,
+      "hash": "#/studio?c=oc-mxrsgyd30v",
+      "title": "本地测试角色上传图片 · 新角色",
+      "downloadHref": "/downloads/oc-mxrsgyd30v.zip"
+    },
+    "local-model-renders": true,
+    "local-model-url": true,
+    "zip": {
+      "status": 200,
+      "bytes": 1953805,
+      "magic": "PK"
+    },
+    "local-zip-200": true
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "badResponses": [],
+  "failures": [],
+  "passed": true
+}

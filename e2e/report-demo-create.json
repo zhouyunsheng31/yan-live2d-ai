@@ -1,0 +1,43 @@
+{
+  "baseUrl": "https://yan-live2d-ai.vercel.app",
+  "checks": {
+    "modePill": "静态演示模式",
+    "mode-pill-demo": true,
+    "health": {
+      "status": 200,
+      "ct": "application/json; charset=utf-8",
+      "body": {
+        "ok": true,
+        "mode": "demo",
+        "service": "dreamweave-live2d-ai"
+      }
+    },
+    "health-demo": true,
+    "upload-preview": true,
+    "resultText": "演示模式 · 匹配预置角色\n妍 · 女仆装\n\n静态站不会真的生图或建模，这里按关键词匹配了预置角色来演示交互。已选的图片不会被上传。运行下方命令或本地 npm start 即可走真实管线。\n\n在工作台打开 →\n下载模型包",
+    "demo-result-tag": true,
+    "demo-result-match": true,
+    "demo-no-upload-note": true,
+    "demo-command-shown": true,
+    "demo-command-has-prompt": true,
+    "no-posts-sent": true,
+    "studio": {
+      "ready": true,
+      "characterId": "yan-maid",
+      "modelUrl": "/models/yan-maid/LM_Avatar_4406f197.model3.json",
+      "ratio": 0.2266,
+      "hash": "#/studio?c=yan-maid"
+    },
+    "demo-result-opens-studio": true,
+    "demo-hash": true,
+    "no-console-errors": true,
+    "no-page-errors": true,
+    "no-bad-responses": true
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "badResponses": [],
+  "posts": [],
+  "failures": [],
+  "passed": true
+}

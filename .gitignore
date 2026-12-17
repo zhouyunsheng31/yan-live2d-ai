@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.log
+server.pid
+pipeline/.lumi-home/
+pipeline/build/
+pipeline/uploads/
+pipeline/clean/
+pipeline/raw/
+docs/raw-*/

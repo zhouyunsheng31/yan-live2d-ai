@@ -1,0 +1,760 @@
+{
+  "mode": "prod",
+  "baseUrl": "https://yan-live2d-ai.vercel.app",
+  "startedAt": "2026-12-17T16:39:52.681Z",
+  "checks": {
+    "landingStatus": 200,
+    "landing-200": true,
+    "title": "织梦 Live2D AI：一句话、一张图，做出会眨眼能换装的角色",
+    "landing-title": true,
+    "showcaseCards": 5,
+    "landing-cards-5": true,
+    "landing-hero-image": true,
+    "landingOverflow": {
+      "scrollWidth": 1440,
+      "innerWidth": 1440,
+      "overflowing": 0
+    },
+    "landing-no-overflow": true,
+    "studio-model-ready": true,
+    "canvasOpaqueRatio": 0.2159,
+    "model-renders": true,
+    "mouseFollow": {
+      "angleCenter": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0
+      },
+      "angleRight": {
+        "ParamAngleX": 26.393291473388672,
+        "ParamAngleY": 5.518596649169922,
+        "ParamEyeBallX": 0.7038712501525879,
+        "ParamEyeBallY": 0.19196484982967377
+      },
+      "angleLeft": {
+        "ParamAngleX": -26.390287399291992,
+        "ParamAngleY": -9.197291374206543,
+        "ParamEyeBallX": -0.7038134932518005,
+        "ParamEyeBallY": -0.31993216276168823
+      }
+    },
+    "follow-angle-right": true,
+    "follow-eye-right": true,
+    "follow-angle-left": true,
+    "preloaded": [
+      "yan",
+      "yan-pajama",
+      "yan-maid",
+      "yan-school"
+    ],
+    "preload-yan-family": true,
+    "seamlessSwitch": {
+      "preloaded": [
+        "yan",
+        "yan-pajama",
+        "yan-maid",
+        "yan-school"
+      ],
+      "beforeSwitch": {
+        "char": "yan",
+        "cheek": 0.9999991655349731,
+        "mouthForm": 0.8999992609024048,
+        "eyeSmile": 0.7999993562698364,
+        "mouthOpen": 0.550000011920929,
+        "fades": 0
+      },
+      "duringSwitch": {
+        "loadingVisible": false,
+        "switching": true,
+        "ready": true
+      },
+      "midSwitch": {
+        "loadingVisible": false,
+        "ready": true,
+        "switching": false,
+        "ratio": 0.2218,
+        "char": "yan-pajama",
+        "switchMs": 9
+      },
+      "afterSwitch": {
+        "char": "yan-pajama",
+        "cheek": 1,
+        "mouthForm": 0.8999999761581421,
+        "eyeSmile": 0.800000011920929,
+        "mouthOpen": 0.550000011920929,
+        "moods": "Love",
+        "ready": true,
+        "fades": 1
+      },
+      "charLatency": 794
+    },
+    "seamless-no-loading-overlay": true,
+    "seamless-stays-rendered": true,
+    "seamless-fast-activation": true,
+    "seamless-mood-kept": true,
+    "seamless-slider-kept": true,
+    "seamless-crossfade-ran": true,
+    "blush": {
+      "last": "Blush",
+      "cheek": 0.9599999785423279,
+      "mouthForm": 0.4000000059604645
+    },
+    "expression-blush-fired": true,
+    "expression-blush-param": true,
+    "smile": {
+      "last": "Smile",
+      "eyeSmile": 1,
+      "mouthForm": 0.8600000143051147
+    },
+    "expression-smile-param": true,
+    "pout": {
+      "last": "Pout",
+      "pucker": 0.6299999952316284,
+      "mouthForm": -0.8899999856948853
+    },
+    "expression-pout-param": true,
+    "moodPanel": {
+      "native": 8,
+      "extended": 10,
+      "reset": true,
+      "desc": "自然 · Neutral：清除表情，回到 Idle 呼吸与眨眼；扩展心情的运行时叠加同时淡出。"
+    },
+    "mood-panel-groups": true,
+    "mood-Smile-effective": true,
+    "mood-Curious-effective": true,
+    "mood-Surprise-effective": true,
+    "mood-Blush-effective": true,
+    "mood-Pout-effective": true,
+    "mood-Winking-effective": true,
+    "mood-Focus-effective": true,
+    "mood-Smirk-effective": true,
+    "mood-Angry-effective": true,
+    "mood-Sad-effective": true,
+    "mood-Sleepy-effective": true,
+    "mood-Love-effective": true,
+    "mood-Cry-effective": true,
+    "mood-Proud-effective": true,
+    "mood-Puzzled-effective": true,
+    "mood-Fear-effective": true,
+    "mood-Excited-effective": true,
+    "mood-Deadpan-effective": true,
+    "moodMatrix": {
+      "Smile": {
+        "ok": true,
+        "ms": 2399,
+        "params": {
+          "ParamEyeLSmile": 1,
+          "ParamCheek": 0.54,
+          "ParamMouthForm": 0.86
+        },
+        "desc": "开心 · Smile：exp3 Smile：眼笑 1.0、腮红 0.54、嘴角 0.86，并点头。"
+      },
+      "Curious": {
+        "ok": true,
+        "ms": 2417,
+        "params": {
+          "ParamEyeLOpen": 1.14,
+          "ParamMouthForm": 0.17
+        },
+        "desc": "好奇 · Curious：exp3 Curious：睁大双眼 1.15、嘴角微扬 0.17。"
+      },
+      "Surprise": {
+        "ok": true,
+        "ms": 3953,
+        "params": {
+          "ParamEyeLOpen": 1.16,
+          "ParamIrisSize": -0.55,
+          "ParamMouthPucker": 0.72
+        },
+        "desc": "惊讶 · Surprise：exp3 Surprise：双眼 1.16、瞳孔缩小 -0.55、嘟嘴 0.72。"
+      },
+      "Blush": {
+        "ok": true,
+        "ms": 3572,
+        "params": {
+          "ParamCheek": 0.96
+        },
+        "desc": "害羞 · Blush：exp3 Blush：腮红 0.96、嘴角 0.4、微眨眼 0.86。"
+      },
+      "Pout": {
+        "ok": true,
+        "ms": 1720,
+        "params": {
+          "ParamMouthForm": -0.89,
+          "ParamMouthPucker": 0.63
+        },
+        "desc": "嘟嘴 · Pout：exp3 Pout：嘴角 -0.89、收圆 0.63。"
+      },
+      "Winking": {
+        "ok": true,
+        "ms": 2734,
+        "params": {
+          "ParamEyeROpen": 0,
+          "ParamEyeRSmile": 1
+        },
+        "desc": "眨眼 · Winking：exp3 Winking：单眼闭合 + 笑眼、腮红 0.33，并做 Wink 动作。"
+      },
+      "Focus": {
+        "ok": true,
+        "ms": 1537,
+        "params": {
+          "ParamEyeLOpen": 0.87,
+          "ParamIrisSize": 0.09
+        },
+        "desc": "专注 · Focus：exp3 Focus：眯眼 0.81/0.84、瞳孔微调、嘴角 0.23。"
+      },
+      "Smirk": {
+        "ok": true,
+        "ms": 1953,
+        "params": {
+          "ParamMouthForm": 0.52,
+          "ParamMouthX": -0.26
+        },
+        "desc": "俏皮 · Smirk：exp3 Smirk：半眯眼、嘴角 0.59、歪嘴 -0.41。"
+      },
+      "Angry": {
+        "ok": true,
+        "ms": 934,
+        "params": {
+          "ParamMouthForm": -0.95,
+          "ParamEyeLOpen": 0.43,
+          "ParamCheek": 0.54
+        },
+        "desc": "生气 · Angry：运行时：眯眼瞪视 0.42 + 嘴角 -1 张开 0.16 + 低头前倾 + 气得腮红 0"
+      },
+      "Sad": {
+        "ok": true,
+        "ms": 1370,
+        "params": {
+          "ParamMouthForm": -0.97,
+          "ParamEyeLOpen": 0.59,
+          "ParamMouthOpenY": 0.17
+        },
+        "desc": "难过 · Sad：运行时：垂眼 0.58 + 缩瞳 -0.35 + 抿嘴微张 0.18 + 低头歪向一侧 + 腮"
+      },
+      "Sleepy": {
+        "ok": true,
+        "ms": 1314,
+        "params": {
+          "ParamEyeLOpen": 0.3,
+          "ParamMouthOpenY": 0.41
+        },
+        "desc": "困倦 · Sleepy：运行时：半闭眼 0.3 + 张嘴打哈欠 0.42 + 歪头 9° + 视线下垂。"
+      },
+      "Love": {
+        "ok": true,
+        "ms": 1797,
+        "params": {
+          "ParamCheek": 0.97,
+          "ParamEyeLSmile": 0.78,
+          "ParamMouthOpenY": 0.39
+        },
+        "desc": "心动 · Love：运行时：笑眼 0.8 + 放大瞳孔 + 满腮红 + 张嘴笑 + 歪头，并点头。"
+      },
+      "Cry": {
+        "ok": true,
+        "ms": 1565,
+        "params": {
+          "ParamMouthForm": -0.82,
+          "ParamMouthOpenY": 0.49,
+          "ParamCheek": 0.49
+        },
+        "desc": "哭泣 · Cry：运行时：垂眼 + 张嘴哭 0.5 + 嘴角 -0.85 + 腮红 0.5 + 身体重心偏移。"
+      },
+      "Proud": {
+        "ok": true,
+        "ms": 1357,
+        "params": {
+          "ParamEyeLOpen": 0.47,
+          "ParamMouthForm": 0.63
+        },
+        "desc": "得意 · Proud：运行时：半眯眼俯视 + 抬下巴 9° + 嘴角 0.65 歪嘴 + 歪头。"
+      },
+      "Puzzled": {
+        "ok": true,
+        "ms": 1193,
+        "params": {
+          "ParamEyeLOpen": 0.95,
+          "ParamEyeROpen": 0.4,
+          "ParamMouthPucker": 0.44
+        },
+        "desc": "疑惑 · Puzzled：运行时：一睁一眯不对称眼 + 歪头 10° + 小圆嘴 + 向上斜看。"
+      },
+      "Fear": {
+        "ok": true,
+        "ms": 2779,
+        "params": {
+          "ParamEyeLOpen": 1.15,
+          "ParamIrisSize": -0.58,
+          "ParamMouthOpenY": 0.58
+        },
+        "desc": "恐惧 · Fear：运行时：瞪大眼 1.15 + 缩瞳 -0.6 + 张嘴 0.6 + 收肩 + 后退。"
+      },
+      "Excited": {
+        "ok": true,
+        "ms": 1447,
+        "params": {
+          "ParamEyeLSmile": 0.68,
+          "ParamMouthOpenY": 0.73,
+          "ParamMouthForm": 0.92
+        },
+        "desc": "兴奋 · Excited：运行时：大眼笑 + 大张嘴 0.75 + 嘴角 0.95 + 腮红 0.85 + 抬头"
+      },
+      "Deadpan": {
+        "ok": true,
+        "ms": 3022,
+        "params": {
+          "ParamEyeLOpen": 0.4,
+          "ParamMouthWidth": -0.58
+        },
+        "desc": "无语 · Deadpan：运行时：死鱼半睁眼 0.38 + 扁平嘴 -0.45 + 侧目 -0.55 + 歪头。"
+      }
+    },
+    "motion-nod": true,
+    "motionWink": {
+      "last": "Wink",
+      "minEyeROpen": 0
+    },
+    "motion-wink-fired": true,
+    "motion-wink-eye-closes": true,
+    "motion-breeze-fired": true,
+    "cheekManual": {
+      "val": 0.800000011920929,
+      "label": "80%"
+    },
+    "slider-cheek-param": true,
+    "slider-cheek-label": true,
+    "mouthManual": {
+      "val": 1,
+      "label": "100%"
+    },
+    "slider-mouth-param": true,
+    "slider-mouth-label": true,
+    "cheekAuto": {
+      "val": 0.03345193341374397,
+      "label": "自动（跟随表情）"
+    },
+    "slider-cheek-auto": true,
+    "toggle-follow-off": true,
+    "followOffAngle": 17.287975311279297,
+    "follow-off-returns": true,
+    "stage-theme-night": true,
+    "bubble": "我在！鼠标再往右一点点，我就能看到啦。\n\n点击互动 · 预设台词",
+    "stage-bubble": true,
+    "wardrobe-yan-maid-ready": true,
+    "wardrobe-yan-pajama-ready": true,
+    "wardrobe-yan-school-ready": true,
+    "wardrobe-nova-ready": true,
+    "wardrobe-yan-ready": true,
+    "wardrobe": {
+      "yan-maid": {
+        "ratio": 0.214,
+        "modelUrl": "/models/yan-maid/LM_Avatar_4406f197.model3.json",
+        "ready": true,
+        "error": null
+      },
+      "yan-pajama": {
+        "ratio": 0.2227,
+        "modelUrl": "/models/yan-pajama/LM_Avatar_b4e177c1.model3.json",
+        "ready": true,
+        "error": null
+      },
+      "yan-school": {
+        "ratio": 0.2021,
+        "modelUrl": "/models/yan-school/LM_Avatar_cd24fdf0.model3.json",
+        "ready": true,
+        "error": null
+      },
+      "nova": {
+        "ratio": 0.1527,
+        "modelUrl": "/models/nova/LM_Nova_02fa9d07.model3.json",
+        "ready": true,
+        "error": null
+      },
+      "yan": {
+        "ratio": 0.2087,
+        "modelUrl": "/models/yan/LM_Yan_76cf74f8.model3.json",
+        "ready": true,
+        "error": null
+      }
+    },
+    "wardrobe-maid-renders": true,
+    "download-href": true,
+    "zip": {
+      "status": 200,
+      "bytes": 2362144,
+      "magic": "PK"
+    },
+    "zip-download-200": true,
+    "download-event": true,
+    "model-requests-200": true,
+    "model-requests-count": true,
+    "dark-mode": true,
+    "mobileLandingOverflow": {
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowing": 0
+    },
+    "mobile-landing-no-overflow": true,
+    "mobileCanvasRatio": 0.3,
+    "mobile-model-renders": true,
+    "mobileStudioOverflow": {
+      "scrollWidth": 390,
+      "innerWidth": 390,
+      "overflowing": 0
+    },
+    "mobile-studio-no-overflow": true,
+    "mobileMood": {
+      "last": "Smile",
+      "ratio": 0.32
+    },
+    "mobile-tap-mood": true,
+    "mobileExtendedMood": {
+      "last": "Love",
+      "cheek": 0.9854524731636047,
+      "loading": false,
+      "pre": [
+        "yan-maid",
+        "yan",
+        "yan-pajama",
+        "yan-school"
+      ]
+    },
+    "mobile-extended-mood": true,
+    "mobile-after-switch-no-overflow": true,
+    "no-console-errors": true,
+    "no-page-errors": true,
+    "no-failed-requests": true,
+    "no-bad-responses": true
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": [],
+  "badResponses": [],
+  "modelRequests": [
+    {
+      "url": "/scripts/live2dcubismcore.min.js",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.2048/texture_00.png",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.2048/texture_00.png",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.2048/texture_00.png",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.2048/texture_00.png",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Nod.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Blush.exp3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Smile.exp3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Pout.exp3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Curious.exp3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Surprise.exp3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Wink.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Winking.exp3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Focus.exp3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Smirk.exp3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Turn.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Breeze.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/nova/LM_Nova_02fa9d07.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/nova/LM_Nova_02fa9d07.2048/texture_00.png",
+      "status": 200
+    },
+    {
+      "url": "/models/nova/LM_Nova_02fa9d07.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/nova/LM_Nova_02fa9d07.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/nova/LM_Nova_02fa9d07_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.2048/texture_00.png",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197_Smile.exp3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197_Nod.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/scripts/live2dcubismcore.min.js",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.2048/texture_00.png",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.2048/texture_00.png",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.2048/texture_00.png",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-maid/LM_Avatar_4406f197.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan/LM_Yan_76cf74f8_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.model3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.2048/texture_00.png",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.moc3",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0_Idle.motion3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-school/LM_Avatar_cd24fdf0.physics3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1_Smile.exp3.json",
+      "status": 200
+    },
+    {
+      "url": "/models/yan-pajama/LM_Avatar_b4e177c1_Nod.motion3.json",
+      "status": 200
+    }
+  ],
+  "failures": [],
+  "passed": true,
+  "finishedAt": "2026-12-17T16:43:06.572Z"
+}

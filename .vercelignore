@@ -1,0 +1,17 @@
+node_modules
+dist
+.vercel
+pipeline/.lumi-home
+pipeline/build
+pipeline/raw
+pipeline/clean
+pipeline/uploads
+pipeline/jobs
+pipeline/logs
+docs/raw-shots
+docs/raw-preview
+e2e
+server
+server.log
+server.pid
+*.log

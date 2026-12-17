@@ -1,0 +1,61 @@
+{
+  "id": "yan-school",
+  "name": "妍 · 学院装",
+  "prompt": "严格保持参考图中角色的脸型五官、琥珀色大眼、深青蓝色双丸子头、橙色蝴蝶结发饰和橙色小锅发夹完全不变，保持正面全身、双臂微张的 A-pose 站姿、体型比例、自然闭口微笑、双眼睁开、完整头顶与鞋子、居中构图与画面留白完全一致；仅将身上的服装换成：日系学院风制服：藏青色水手服上衣配白色领巾、灰色格纹百褶裙、深色及膝袜和棕色乐福鞋。纯透明背景，二次元赛璐璐平涂插画，干净清晰的描边，色彩鲜明，无文字无水印，无其他人物。",
+  "status": "done",
+  "step": "done",
+  "progress": 100,
+  "message": "角色已就绪",
+  "startedAt": "2026-12-17T14:59:39.911Z",
+  "updatedAt": "2026-12-17T15:00:25.119Z",
+  "logs": [
+    "[14:59:39] 使用已有图片 pipeline/raw/yan-school.png",
+    "[14:59:49] 透明通道处理: {\"src\": \"/root/.pots/bots/xiaoguo/workspace/sumus-live2d-clone/pipeline/raw/yan-school.png\", \"dst\": \"/root/.pots/bots/xiaoguo/workspace/sumus-live2d-clone/pipeline/clean/yan-school.png\", \"size\": [1024, 1536], \"cornerAlpha\": [0, 0, 0, 0], \"opaqueCorners\": 0, \"bbox\": [90, 66, 933, 1496], \"opaqueRatio\": 0.3441}",
+    "[14:59:49] 角色包围盒 844x1431 @ (90,66)，占画布 93% 高",
+    "[15:00:12] LumiMotion studio.py build --engine local 开始（本地排队）",
+    "[15:00:24] LumiMotion 完成（35s）",
+    "[15:00:24] 模型导出 LM_Avatar_cd24fdf0: 30 参数 / 6 动作 / 8 表情",
+    "[15:00:25] 完成：/models/yan-school/LM_Avatar_cd24fdf0.model3.json（ZIP 2.20 MB）"
+  ],
+  "result": {
+    "id": "yan-school",
+    "name": "妍 · 学院装",
+    "prompt": "严格保持参考图中角色的脸型五官、琥珀色大眼、深青蓝色双丸子头、橙色蝴蝶结发饰和橙色小锅发夹完全不变，保持正面全身、双臂微张的 A-pose 站姿、体型比例、自然闭口微笑、双眼睁开、完整头顶与鞋子、居中构图与画面留白完全一致；仅将身上的服装换成：日系学院风制服：藏青色水手服上衣配白色领巾、灰色格纹百褶裙、深色及膝袜和棕色乐福鞋。纯透明背景，二次元赛璐璐平涂插画，干净清晰的描边，色彩鲜明，无文字无水印，无其他人物。",
+    "createdAt": "2026-12-17T15:00:25.118Z",
+    "sourceImage": "pipeline/clean/yan-school.png",
+    "modelFolder": "LM_Avatar_cd24fdf0",
+    "entry": "LM_Avatar_cd24fdf0.model3.json",
+    "modelUrl": "/models/yan-school/LM_Avatar_cd24fdf0.model3.json",
+    "zipUrl": "/downloads/yan-school.zip",
+    "zipBytes": 2306261,
+    "zipFiles": 21,
+    "stats": {
+      "parameters": 30,
+      "motions": [
+        "Idle",
+        "Breeze",
+        "Nod",
+        "Turn",
+        "Wink",
+        "Speak"
+      ],
+      "expressions": [
+        "Smile",
+        "Blush",
+        "Curious",
+        "Focus",
+        "Surprise",
+        "Winking",
+        "Smirk",
+        "Pout"
+      ],
+      "meshes": 12,
+      "modelVersion": "1.2.1"
+    },
+    "warnings": [
+      "本地草稿保留连贯底稿，五官分层。独立发束与遮挡补画需要云端精拆。"
+    ]
+  },
+  "error": null,
+  "finishedAt": "2026-12-17T15:00:25.118Z"
+}

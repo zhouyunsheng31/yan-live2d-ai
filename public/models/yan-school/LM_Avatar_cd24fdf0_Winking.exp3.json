@@ -1,0 +1,37 @@
+{
+ "Type": "Live2D Expression",
+ "FadeInTime": 0.17,
+ "FadeOutTime": 0.24,
+ "Parameters": [
+  {
+   "Id": "ParamEyeROpen",
+   "Value": 0,
+   "Blend": "Overwrite"
+  },
+  {
+   "Id": "ParamEyeRSmile",
+   "Value": 1,
+   "Blend": "Overwrite"
+  },
+  {
+   "Id": "ParamCheek",
+   "Value": 0.33,
+   "Blend": "Overwrite"
+  },
+  {
+   "Id": "ParamMouthForm",
+   "Value": 0.59,
+   "Blend": "Overwrite"
+  },
+  {
+   "Id": "ParamMouthX",
+   "Value": 0.238,
+   "Blend": "Overwrite"
+  },
+  {
+   "Id": "ParamEyeLOpen",
+   "Value": 0.967,
+   "Blend": "Overwrite"
+  }
+ ]
+}
